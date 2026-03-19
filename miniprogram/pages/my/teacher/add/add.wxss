@@ -1,0 +1,19 @@
+/* pages/my/teacher/add/add.wxss */
+@import "/pages/my/teacher/settle/settle.wxss";
+
+.range{
+  padding: 0 15rpx;
+  line-height: 50rpx;
+  margin: 24rpx 10rpx;
+  font-size: 25rpx;
+  border: 1rpx solid #555555;
+  border-radius: 10rpx;
+  display: inline-block;
+}
+
+.time_say{
+  height: 30rpx;
+  line-height: 30rpx;
+  font-size: 18rpx;
+  color: #555555;
+}

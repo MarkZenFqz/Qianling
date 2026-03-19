@@ -1,0 +1,162 @@
+/* pages/my/manager/teaccher/teacher.wxss */
+page{
+  background-color: #1f1f1d;
+  color: #ffffff;
+}
+
+/* 切换 */
+.Tabbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  background-color: #1f1f1d;
+  display: flex;
+  width: 100%;
+}
+
+.tabbar0{
+  width: 50%;
+  text-align: center;
+  line-height: 60rpx;
+  color: #aaaaaa;
+}
+
+.tabbar1{
+  width: 50%;
+  text-align: center;
+  line-height: 60rpx;
+  color: #fafafa;
+  border-bottom: 5rpx solid #fafafa;
+}
+
+
+/* 学校列表 */
+.Teacher {
+  width: 86%;
+  margin: 3% 5% 0 5%;
+  padding: 2%;
+}
+
+.teacher_Title{
+  width: 630rpx;
+  display: flex;
+}
+
+.teacher_logo{
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+}
+
+.teacher_Name {
+  width: 550rpx;
+  margin-left: 20rpx;
+}
+
+.teacher_name {
+  font-size: 32rpx;
+  font-weight: 600;
+  line-height: 60rpx;
+}
+
+.teacher_discipline {
+  font-size: 32rpx;
+  font-weight: 300;
+  line-height: 60rpx;
+}
+
+.teacher_Content{
+  width: 645rpx;
+  display: flex;
+  margin-top: 10rpx;
+}
+
+.teacher_bg{
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: 20rpx;
+}
+
+.teacher_Text{
+  width: 445rpx;
+}
+
+.teacher_List{
+  width: 445rpx;
+  display: flex;
+  padding: 5rpx 0;
+}
+
+.teacher_icon{
+  width: 30rpx;
+  height: 30rpx;
+  margin: 0 10rpx;
+}
+
+.teacher_address{
+  width: 395rpx;
+  font-size: 27rpx;
+  line-height: 30rpx;
+  color: #aaaaaa;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teacher_school{
+  width: 395rpx;
+  font-size: 25rpx;
+  line-height: 30rpx;
+  color: #999999;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teacher_intro{
+  width: 395rpx;
+  line-height: 30rpx;
+  font-size: 25rpx;
+  color: #888888;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teacher_score {
+	width: 30rpx;
+	height: 30rpx;
+	margin: 0 5rpx;
+	float: left;
+}
+
+.teacher_score_number {
+  line-height: 35rpx;
+  height: 35rpx;
+	margin: 0 5rpx;
+  float: left;
+  font-size: 22rpx;
+  color: #888888;
+}
+
+/* 通过和不通过按钮 */
+.Button{
+  width: 100%;
+  display: flex;
+}
+
+.button{
+  width: 48%;
+  margin: 0 1%;
+  border-radius: 15rpx;
+  line-height: 60rpx;
+  text-align: center;
+  box-shadow: 0 0 2rpx #aaaaaa;
+  color: #aaaaaa;
+}

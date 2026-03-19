@@ -1,0 +1,380 @@
+/* pages/position/position.wxss */
+page{
+	background-color: #f6f6f6;
+}
+
+/* 教学科目、教学费用 */
+.Discipline {
+	width: 90%;
+	padding: 5%;
+	display: flex;
+}
+
+.discipline {
+	font-size: 55rpx;
+	font-weight: 800;
+	width: 500rpx;
+}
+
+.discipline_grade {
+	margin-right: 20rpx;
+	float: left;
+}
+
+.price {
+	width: 175rpx;
+	font-size: 45.3rpx;
+	font-weight: 800;
+	color: #1CCC89;
+	text-align: right;
+}
+
+/* 地理位置 */
+.Address {
+	width: 90%;
+	padding: 0 5%;
+	display: flex;
+}
+
+.address_icon {
+	width: 40rpx;
+	height: 40rpx;
+}
+
+.address_text {
+	line-height: 40rpx;
+	font-size: 25rpx;
+	margin-left: 10rpx;
+}
+
+/* 学历 */
+.University{
+	width: 90%;
+	margin: 1% 5%;
+	display: flex;
+}
+
+.university{
+	margin: 5rpx 10rpx 5rpx 0;
+	color: #1f1f1d;
+	padding: 0 15rpx;
+	line-height: 30rpx;
+	border-radius: 5rpx;
+	font-size: 20rpx;
+	border: 1rpx solid #1f1f1d;
+}
+
+/* 家教老师 */
+.Teacher {
+	width: 90%;
+	padding: 5% 0;
+	margin: 5%;
+	border-top: 1rpx solid #cccccc;
+	border-bottom: 1rpx solid #cccccc;
+}
+
+.teacher_avatar {
+	background-color: #d0d0d0;
+	border-radius: 50%;
+	width: 120rpx;
+	height: 120rpx;
+	float: left;
+}
+
+.teacher_name {
+	font-size: 32rpx;
+	font-weight: 600;
+	width: 485rpx;
+	line-height: 60rpx;
+	margin-left: 20rpx;
+	float: left;
+}
+
+.teacher_certification{
+	width: 50rpx;
+	height: 50rpx;
+	float: left;
+}
+
+.teacher_Score {
+	width: 485rpx;
+	margin-left: 20rpx;
+	float: left;
+	font-size: 25rpx;
+	color: #555555;
+}
+
+.teacher_score {
+	width: 30rpx;
+	height: 30rpx;
+	margin: 5rpx;
+	float: left;
+}
+
+/* 教师资格证 */
+.Scroll{
+	width: 90%;
+	margin: 0 5%;
+	white-space: nowrap;
+	height: 322rpx;
+}
+
+.scroll{
+	width: 300rpx;
+	height: 300rpx;
+	margin: 11rpx 22rpx 11rpx 0;
+	display: inline-block;
+	background-color: #f6f6f6;
+}
+
+/* 教学理念 */
+.title{
+	width: 90%;
+	margin: 5% 5% 0 5%;
+	font-size: 32rpx;
+	font-weight: 800;
+}
+
+.idea{
+	width: 94%;
+	margin: 0 5%;
+	font-size: 30rpx;
+	color: #80899a;
+}
+
+/* 课程 */
+.Course{
+	width: 92%;
+	margin: 0 3% 0 5%;
+}
+
+.course{
+	width: 307rpx;
+	float: left;
+	padding: 20rpx 10rpx;
+	margin: 5rpx;
+}
+
+.course_title{
+	font-size: 32rpx;
+	font-weight: 800;
+	text-align: center;
+}
+
+.course_year{
+	font-size: 25rpx;
+	font-weight: 300;
+	text-align: center;
+	line-height: 28rpx;
+}
+
+.course_time{
+	font-size: 25rpx;
+	font-weight: 300;
+	text-align: center;
+	line-height: 28rpx;
+}
+
+.course_range{
+	font-size: 30rpx;
+	font-weight: 400;
+	text-align: center;
+	color: #1f1f1d;
+}
+
+/* 上课说明步骤 */
+.Step{
+  width: 90%;
+  margin: 0 5%;
+  display: flex;
+  font-size: 0;
+}
+
+.step{
+  width: 75rpx;
+}
+
+.step_index{
+  width: 35rpx;
+  height: 35rpx;
+  margin: 0 20rpx;
+  border-radius: 50%;
+  border-radius: 50%;
+  background-color: #1CCC89;
+  color: #f0f0f0;
+  font-size: 25rpx;
+  line-height: 35rpx;
+  font-weight: bold;
+  text-align: center;
+}
+
+.step_line{
+  width: 3rpx;
+  margin: 0 36rpx;
+  height: 100rpx;
+  background-color: #1CCC89;
+}
+
+.text{
+  width: 600;
+  font-size: 25rpx;
+  line-height: 35rpx;
+  color: #555555;
+}
+
+/* 底部分享、收藏、预约课程 */
+.Tabbar{
+	position: fixed;
+	bottom: 0;
+	padding: 4% 3% 8% 3%;
+	width: 94%;
+	display: flex;
+	background-color: #f6f6f6;
+	border-top: 1rpx solid #d0d0d0;
+}
+
+.tabbar{
+	width: 100rpx;
+	font-size: 0;
+}
+
+.tabbar_icon{
+	width: 50rpx;
+	height: 50rpx;
+	margin: 0 25rpx;
+}
+
+.tabbar_text{
+	width: 100%;
+	text-align: center;
+	color: #2c2c2c;
+	font-size: 28rpx;
+	text-align: center;
+	line-height: 40rpx;
+}
+
+.tabbar_make{
+	width: 455rpx;
+	margin: 0 25rpx;
+	text-align: center;
+	line-height: 90rpx;
+	background-color: #1CCC89;
+	color: #ffffff;
+	border-radius: 35rpx;
+}
+
+/* 背景色 */
+.bg_black{
+  width: 100%;
+  height: 100%;
+  background-color: #000000;
+  opacity: 0.5;
+  z-index: 9;
+	position: fixed;
+	overflow: hidden;
+  touch-action: none;
+}
+
+/* 弹起选项框 */
+.Spring{
+  position: fixed;
+  bottom: 0;
+  width: 90%;
+  padding: 7.5% 5%;
+  border-radius: 45rpx;
+  background-color: #ffffff;
+  z-index: 999;
+}
+
+.spring{
+	width: 675rpx;
+  display: flex;
+	white-space: nowrap;
+}
+
+.spring_course{
+	width: 307rpx;
+	padding: 20rpx 10rpx;
+	margin: 5rpx;
+	display: inline-block;
+}
+
+.spring_time{
+	width: 48%;
+	margin: 0 1%;
+	text-align: center;
+	font-size: 28rpx;
+	color: #2c2c2c;
+	line-height: 50rpx;
+	height: 50rpx;
+	border: 1rpx solid #2c2c2c;
+	border-radius: 5rpx;
+}
+
+/* 用户头像 */
+.spring_avatar{
+  width: 100rpx;
+  height: 100rpx;
+  background-color: #f6f6f6;
+  border-radius: 50%;
+}
+
+.spring_Text{
+  width: 555rpx;
+  margin-left: 20rpx;
+}
+
+.spring_name{
+  color: #2c66a8;
+  width: 100%;
+  line-height: 50rpx;
+}
+
+.spring_phone{
+  width: 100%;
+  color: #555555;
+  font-size: 28rpx;
+  line-height: 50rpx;
+}
+
+.spring_city{
+  background-color: #f6f6f6;
+  width: 96%;
+  padding: 4% 2% 2% 2%;
+  margin-top: 25rpx;
+  line-height: 40rpx;
+  color: #555555;
+	font-size: 28rpx;
+	/* 让文本换行 */
+	white-space: normal;
+}
+
+.spring_address{
+  background-color: #f6f6f6;
+  width: 96%;
+  padding: 2% 2% 4% 2%;
+  line-height: 40rpx;
+  color: #555555;
+	font-size: 28rpx;
+	white-space: normal;
+}
+
+.spring_note{
+	width: 88%;
+	padding: 2% 5%;
+	border-bottom: 1rpx solid #2c2c2c;
+	font-size: 28rpx;
+	color: #2c2c2c;
+	margin: 1%;
+}
+
+.pay{
+  width: 90%;
+  margin: 5%;
+  border-radius: 45rpx;
+  background-color: #1CCC89;
+  color: #ffffff;
+  font-weight: bold;
+  text-align: center;
+  line-height: 88rpx;
+}

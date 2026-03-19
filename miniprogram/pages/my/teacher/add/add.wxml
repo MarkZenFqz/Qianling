@@ -1,0 +1,43 @@
+<!--pages/my/teacher/add/add.wxml-->
+<form bindsubmit='formSubmit'>
+
+<button open-type="contact" class="contact">填写遇到问题？点击这里：在线客服、填写助手</button>
+<picker mode="selector" range="{{day_array}}" bindchange="day">
+  <view class='List'>
+    <view class="title">周内时间</view>
+    <input disabled="true" class="list" placeholder="请输入星期几" value="{{day}}"></input>
+  </view>
+</picker>
+
+<view class="time_say">开始和结束时间为一天可家教时间，如：周一16:00~21:00、周六10:00~21:00</view>
+
+<picker mode="time" bindchange="start">
+  <view class='List'>
+    <view class="title">开始时间</view>
+    <input name="start" disabled="true" class="list" placeholder="请输入当天开始时间" value="{{start}}"></input>
+  </view>
+</picker>
+<picker mode="time" bindchange="end">
+  <view class='List'>
+    <view class="title">结束时间</view>
+    <input name="end" disabled="true" class="list" placeholder="请输入当天结束时间" value="{{end}}"></input>
+  </view>
+</picker>
+
+<view style="height: 20rpx;"></view>
+
+<view class='List'>
+  <view class="title">家教范围</view>
+  <scroll-view scroll-x="true" class="list">
+    <view class="range" bindtap="del_range" data-index="{{index}}" wx:for="{{range}}" wx:key="unique">{{item}}</view>
+    <picker wx:if="{{range.length<12}}" bindchange="range" range="{{address}}" style="display: inline-block;">
+      <view class="range">添加范围</view>
+    </picker>
+  </scroll-view>
+</view>
+
+<view style="height: 50rpx;"></view>
+
+<button wx:if="{{load}}" style="color: #2c2c2c; background-color: #555555;" class='send'>提交中…</button>
+<button wx:else form-type='submit' class='send'>确认</button>
+</form>

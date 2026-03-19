@@ -1,0 +1,112 @@
+/* pages/home/detail/detail.wxss */
+@import "/pages/home/home.wxss";
+
+.Order{
+  width: 84%;
+  padding: 3%;
+  margin: 5%;
+  position: relative;
+}
+
+.course {
+  font-size: 45rpx;
+  font-weight: 900;
+  width: 100%;
+  height: 80rpx;
+  color: #525252;
+  line-height: 80rpx;
+}
+
+.state_icon{
+  position: absolute;
+  right: -15rpx;
+  top: -20rpx;
+  width: 140rpx;
+  height: 120rpx;
+}
+
+.state{
+  position: absolute;
+  right: -15rpx;
+  top: -20rpx;
+  width: 140rpx;
+  text-align: center;
+  line-height: 130rpx;
+  color: #ffffff;
+  font-size: 25rpx;
+}
+
+.list {
+  width: 100%;
+  display: flex;
+  padding: 10rpx;
+}
+
+.list_icon {
+  width: 30rpx;
+  height: 30rpx;
+  margin-right: 10rpx;
+}
+
+.list_text {
+  width: 580rpx;
+  height: 30rpx;
+  line-height: 30rpx;
+  font-size: 30rpx;
+  color: #686868;
+}
+
+.list_teacher_name {
+  height: 30rpx;
+  line-height: 30rpx;
+  font-size: 30rpx;
+  color: #686868;
+}
+
+/* 评分 */
+.teacher_score {
+	width: 30rpx;
+	height: 30rpx;
+	margin: 0 5rpx;
+	float: left;
+}
+
+.teacher_score_number {
+  line-height: 35rpx;
+  height: 35rpx;
+	margin: 0 5rpx;
+  float: left;
+  font-size: 22rpx;
+  color: #888888;
+}
+
+/* 底部拨号、留言、查看详情 */
+.Button {
+  width: 100%;
+  margin: 20rpx 0;
+}
+
+.button {
+  padding: 0 25rpx;
+  border-radius: 35rpx;
+  background-color: #ffeeee;
+  color: #ff8888;
+  line-height: 70rpx;
+  margin-left: 25rpx;
+  float: right;
+}
+
+/* 推荐 */
+.recommend{
+  width: 50%;
+  margin: 0 25%;
+  text-align: center;
+  color: #ff7d7d;
+  border-bottom: double 1rpx #fe2121;
+}
+
+.none{
+  width: 250rpx;
+  height: 250rpx;
+  margin: 250rpx;
+}

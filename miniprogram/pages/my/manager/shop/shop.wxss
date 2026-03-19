@@ -1,0 +1,162 @@
+/* pages/my/shop/shop.wxss */
+
+.Store {
+  width: 96%;
+  padding: 2%;
+  display: flex;
+  background-color: #ffffff;
+  position: fixed;
+}
+
+.store_logo {
+	width: 90rpx;
+	height: 90rpx;
+	border-radius: 10rpx;
+}
+
+.store {
+  width: 500rpx;
+  padding-left: 20rpx;
+}
+
+.store_name {
+	width: 100%;
+	font-size: 32rpx;
+  font-weight: 500;
+  line-height: 50rpx;
+}
+
+.store_intro {
+	width: 100%;
+  line-height: 40rpx;
+  font-size: 25rpx;
+  color: #1f1f1d;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.store_edit{
+  width: 106rpx;
+  height: 50rpx;
+  line-height: 50rpx;
+  border-radius: 25rpx;
+  color: #2c66a8;
+  text-align: center;
+  border: 2rpx solid #2c66a8;
+  font-size: 25rpx;
+}
+
+/* 分类 */
+.Classify{
+  width: 100%;
+  background-color: #ffffff;
+  white-space: nowrap;
+  position: fixed;
+  top: 105rpx;
+}
+
+.classify0{
+  padding: 0 25rpx;
+  text-align: center;
+  line-height: 100rpx;
+  color: #1f1f1d;
+  display: inline-block;
+}
+
+.classify1{
+  padding: 0 25rpx;
+  text-align: center;
+  line-height: 100rpx;
+  color: #ff2442;
+  display: inline-block;
+  font-weight: bold;
+}
+
+/* 商品 */
+.Mall{
+  width: 98%;
+  margin: 215rpx 1% 120rpx 1%;
+}
+
+.mall{
+  width: 48%;
+  margin: 1%;
+  background-color: #ffffff;
+  float: left;
+  border-radius: 10rpx;
+}
+
+.mall_img{
+  width: 100%;
+  height: 352.5rpx;
+  border-top-left-radius: 10rpx;
+  border-top-right-radius: 10rpx;
+}
+
+.mall_name{
+  width: 322.5rpx;
+  margin: 5rpx 15rpx;
+  font-size: 30rpx;
+  line-height: 35rpx;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mall_price{
+  width: 322.5rpx;
+  margin: 0 15rpx;
+  font-size: 35rpx;
+  line-height: 40rpx;
+  font-weight: bold;
+  color: #2c66a8;
+}
+
+.mall_price_say{
+  font-size: 23rpx;
+}
+
+.Original{
+  width: 322.5rpx;
+  margin: 0 15rpx 15rpx 15rpx;
+  font-size: 25rpx;
+  color: #6a6a6a;
+  font-weight: 300;
+}
+
+.original{
+  text-decoration:line-through;
+}
+
+.purchase{
+  color: #1f1f1d;
+}
+
+/* 添加商品按钮 */
+.send{
+  height: 50rpx;
+  width: 50rpx;
+  padding: 25rpx;
+  position: fixed;
+  right: 25rpx;
+  bottom: 150rpx;
+  border-radius: 50%;
+  background-color: #000000;
+  box-shadow: 0rpx 3rpx 5rpx #80909B;
+  z-index: 9999;
+}
+
+/* 无宝贝 */
+.not_mall{
+  width: 100%;
+  text-align: center;
+  position: absolute;
+  top: 500rpx;
+  color: #80909b;
+}
+

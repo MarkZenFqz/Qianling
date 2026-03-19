@@ -1,0 +1,39 @@
+/* pages/My/manager/manager.wxss */
+page{
+  background-color: #1f1f1d;
+  color: #ffffff;
+}
+
+/* 列表 */
+.List{
+  width: 100%;
+  display: flex;
+  background-color: #2c2c2c;
+}
+
+.list_icon{
+  width: 45rpx;
+  height: 45rpx;
+  margin: 22.5rpx 30rpx;
+}
+
+.list_text{
+  line-height: 90rpx;
+  width: 570rpx;
+}
+
+.list_right{
+  width: 30rpx;
+  height: 30rpx;
+  margin: 30rpx 22.5rpx;
+}
+
+.version{
+  position: fixed;
+  bottom: 0;
+  width: 90%;
+  padding: 5%;
+  text-align: center;
+  color: #555555;
+  font-size: 25rpx;
+}

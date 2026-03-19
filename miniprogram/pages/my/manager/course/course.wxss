@@ -1,0 +1,2 @@
+/* pages/my/manager/course/course.wxss */
+@import "/pages/course/course.wxss"

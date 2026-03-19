@@ -1,0 +1,3 @@
+<!--pages/my/diagnosis/diagnosis.wxml-->
+<image class="none" src="/images/none.png"></image>
+<view class="none_text">暂无诊断！学习诊断是由已经完成家教的教师对所教学生进行一个学习问题反馈报告</view>

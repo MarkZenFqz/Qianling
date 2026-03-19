@@ -1,0 +1,13 @@
+/* pages/my/diagnosis/diagnosis.wxss */
+.none{
+  width: 250rpx;
+  height: 250rpx;
+  margin: 250rpx 250rpx 100rpx 250rpx;
+}
+
+.none_text{
+  width: 80%;
+  margin: 10%;
+  color: #666666;
+  font-size: 30rpx;
+}

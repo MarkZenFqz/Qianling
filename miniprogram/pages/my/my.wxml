@@ -1,0 +1,49 @@
+<!--pages/my/my.wxml-->
+<view class="Head">
+  <view class="School">
+    <view class="school" bindtap="name">{{user.Name?user.Name:"输入昵称"}}</view>
+    <view class="intro">线上线下家教一对一，黔灵家教，助力每一个学霸梦！</view>
+  </view>
+  <button open-type="chooseAvatar" bind:chooseavatar="onChooseAvatar">
+    <image src="{{user.avatarUrl?user.avatarUrl:'/images/camera.png'}}" class="avatar" mode="aspectFill"></image>
+  </button>
+</view>
+
+<view class="Class">
+  <view class="phone" bindtap="integral">积分：<text style="color: #fe2121;">{{bank.integral}}</text></view>
+  <button open-type="share" class="class">转发</button>
+  <button open-type="contact" class="class">客服</button>
+</view>
+
+<!-- 课程内容 -->
+<view class="Box">
+  <navigator url="/pages/bookmark/mall/mall" class="box">
+    <image class="box_image" src="/images/chinese.png" mode="aspectFill"></image>
+    <image class="box_icon" src="/images/mall0.png"></image>
+    <view class="box_title">积分商城</view>
+  </navigator>
+  <navigator url="/pages/my/diagnosis/diagnosis" class="box">
+    <image class="box_image" src="/images/english.png" mode="aspectFill"></image>
+    <image class="box_icon" src="/images/diagnosis.png"></image>
+    <view class="box_title">学习诊断</view>
+  </navigator>
+  <navigator wx:if="{{teacher}}" url="/pages/my/teacher/teacher?scene={{teacher._id}}" class="box">
+    <image class="box_image" src="/images/art.png" mode="aspectFill"></image>
+    <image class="box_icon" src="/images/teacher.png"></image>
+    <view class="box_title">家教后台</view>
+  </navigator>
+  <navigator wx:else url="/pages/my/teacher/settle/settle" class="box">
+    <image class="box_image" src="/images/art.png" mode="aspectFill"></image>
+    <image class="box_icon" src="/images/teacher.png"></image>
+    <view class="box_title">成为家教</view>
+  </navigator>
+  <navigator url="/pages/my/report/report" class="box">
+    <image class="box_image" src="/images/math.png" mode="aspectFill"></image>
+    <image class="box_icon" src="/images/report.png"></image>
+    <view class="box_title">线下收费</view>
+  </navigator>
+</view>
+
+<view class="version" bindtap="version">Version 1.2.0</view>
+
+

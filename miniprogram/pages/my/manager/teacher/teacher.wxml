@@ -1,0 +1,53 @@
+<!--pages/my/manager/teaccher/teacher.wxml-->
+<view class="Tabbar">
+  <view class="{{current==0?'tabbar1':'tabbar0'}}" bindtap="switch" data-current="0">新入驻</view>
+  <view class="{{current==1?'tabbar1':'tabbar0'}}" bindtap="switch" data-current="1">修改审核</view>
+</view>
+
+<view style="height: 100rpx;"></view>
+
+<!-- 家教 -->
+<view class="Teacher" wx:for="{{teacher}}" wx:key="unique">
+  <navigator url="/pages/home/detail/detail?scene={{item._id}}" class="teacher_Title">
+    <image class="teacher_logo" src="{{item.cover}}" mode="aspectFill"></image>
+    <view class="teacher_Name">
+      <text class="teacher_name">{{item.name}} </text>
+      <text class="teacher_discipline">
+        <block wx:for="{{item.discipline}}" wx:key="unique" wx:for-item="itm"> {{itm.grade}}</block>
+      </text>
+    </view>
+  </navigator>
+  <navigator url="/pages/home/detail/detail?scene={{item._id}}" class="teacher_Content">
+    <image class="teacher_bg" src="{{item.life[0]}}" mode="aspectFill"></image>
+    <view class="teacher_Text">
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/location.png"></image>
+        <view class="teacher_address">{{item.address}}</view>
+      </view>
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/degree.png"></image>
+        <view class="teacher_school">
+          <block wx:if="{{item.educational[2].school}}">{{item.educational[2].school}}(博士) </block>
+          <block wx:if="{{item.educational[1].school}}">{{item.educational[1].school}}(硕士) </block>
+          <block wx:if="{{item.educational[0].school}}">{{item.educational[0].school}}(本科) </block>
+        </view>
+      </view>
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/idea.png"></image>
+        <view class="teacher_intro">{{item.idea}}</view>
+      </view>
+      <view class="teacher_List" style="margin-left: 10rpx;">
+        <image class="teacher_score" wx:for="{{item.score%1==0?(item.score):(item.score-1)}}" wx:key="unique" src="/images/score2.png"></image>
+        <image class="teacher_score" wx:if="{{item.score%1>0?true:false}}" wx:key="unique" src="/images/score1.png"></image>
+        <image class="teacher_score" wx:for="{{item.score%1==0?(5-item.score):(5-(item.score+1))}}" wx:key="unique"v src="/images/score0.png"></image>
+        <view class="teacher_score_number">（{{item.score}}分）</view>
+      </view>
+    </view>
+  </navigator>
+  <view class="Button">
+    <view class="button" bindtap="pass" data-index="{{index}}">通过</view>
+    <view class="button" bindtap="no_pass" data-index="{{index}}">不通过</view>
+  </view>
+</view>
+
+

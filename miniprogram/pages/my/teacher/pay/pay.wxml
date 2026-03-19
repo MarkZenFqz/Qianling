@@ -1,0 +1,26 @@
+<!--pages/face/my/money/money.wxml，店铺和骑手的押金会在money集合中进行记录，同时每一笔扣款和交易也会在money中进行记录-->
+<view bindtap="take" class="pay">
+  <view class="money">￥{{money+store+rider}}</view>
+  <view class="money_say">钱包可用余额￥{{money}}</view>
+</view>
+
+<!-- 列表 -->
+<!-- <view class="List" bindtap="store">
+  <image class="list_icon" src="/images/store.png" mode="aspectFill"></image>
+  <view class="list_title">店铺押金</view>
+  <view class="list_value">{{store?"￥"+store:"充值"}}</view>
+  <image class="right" src="/images/right.png"></image>
+</view>
+<view class="List" bindtap="rider">
+  <image class="list_icon" src="/images/rider.png" mode="aspectFill"></image>
+  <view class="list_title">骑手押金</view>
+  <view class="list_value">{{rider?"￥"+rider:"充值"}}</view>
+  <image class="right" src="/images/right.png"></image>
+</view> -->
+<view class="List">
+  <image class="list_icon" src="{{bank.payment_code?bank.payment_code:'/images/pay_code.png'}}" mode="aspectFill" bindtap="previewImg"></image>
+  <view class="list_title" bindtap="take">资金取出</view>
+  <view class="list_value" bindtap="take">{{take_money?take_money+"元进行中":"取出"}}</view>
+  <image class="right" src="/images/right.png" bindtap="take"></image>
+</view>
+

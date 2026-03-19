@@ -1,0 +1,111 @@
+/* pages/mine/manager/mall/add/add.wxss */
+.List{
+  width: 94%;
+  padding: 0 3%;
+  display: flex;
+  border-bottom: 1rpx solid #f0f0f0;
+  background-color: #ffffff;
+}
+
+.title{
+  width: 15%;
+  line-height: 100rpx;
+  text-align: center;
+}
+
+.list{
+  width: 85%;
+  line-height: 100rpx;
+  height: 100rpx;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.photo{
+  width: 80rpx;
+  height: 80rpx;
+  margin: 10rpx 5rpx;
+  display: inline-block;
+}
+
+.icon{
+  width: 50rpx;
+  height: 50rpx;
+  margin: 10rpx;
+  border: 1rpx solid #808980;
+  padding: 14rpx;
+  display: inline-block;
+}
+
+.say{
+  color: #07559e;
+  height: 40rpx;
+  line-height: 40rpx;
+  font-size: 25rpx;
+  width: 94%;
+  padding: 0 3%;
+  text-align: right;
+}
+
+/* 属性 */
+.Attribute_Title{
+  width: 692rpx;
+  margin: 40rpx 30rpx 15rpx 30rpx;
+  font-weight: bold;
+  font-size: 32rpx;
+}
+
+.Attribute{
+  width: 702rpx;
+  margin: 0 25rpx;
+  display: flex;
+  border-bottom: 1rpx solid #555555;
+}
+
+.attribute_title{
+  padding: 20rpx 0;
+  font-weight: bold;
+  font-size: 28rpx;
+  width: 202rpx;
+  text-align: center;
+  border-right: 1rpx solid #555555;
+  border-left: 1rpx solid #555555;
+}
+
+.attribute_text{
+  padding: 15rpx 10rpx;
+  width: 480rpx;
+  border-right: 1rpx solid #555555;
+}
+
+.attribute{
+  padding: 0 10rpx;
+  background-color: #f0f0f0;
+  line-height: 40rpx;
+  height: 40rpx;
+  font-size: 25rpx;
+  color: #2E2828;
+  float: left;
+  margin-right: 10rpx;
+  margin: 5rpx;
+}
+
+/* 说明 */
+.explain{
+  width: 100%;
+  text-align: center;
+  font-size: 25rpx;
+  color: #808980;
+  margin: 35rpx 0;
+}
+
+.send{
+  width: 80%;
+  margin: 0 10% 350rpx 10%;
+  background-color: #008600;
+  text-align: center;
+  line-height: 90rpx;
+  height: 90rpx;
+  font-size: 30rpx;
+  color: #ffffff;
+}

@@ -1,0 +1,40 @@
+<!--pages/my/manager/sign/sign.wxml-->
+<!-- 搜索框 -->
+<view class="Seek">
+	<view class="Search">
+		<image class="search_icon" src="/images/search.png"></image>
+		<input bindinput="get_sign" class="search" placeholder="{{placeholder}}"></input>
+	</view>
+	<view class="Tabbar">
+		<view class="{{current==0?'tabbar1':'tabbar0'}}" bindtap="switch" data-current="0">全部</view>
+		<view class="{{current==1?'tabbar1':'tabbar0'}}" bindtap="switch" data-current="1">已报名</view>
+		<view class="{{current==2?'tabbar1':'tabbar0'}}" bindtap="switch" data-current="2">预报名</view>
+		<view class="{{current==3?'tabbar1':'tabbar0'}}" bindtap="switch" data-current="3">收藏</view>
+		<view class="{{current==4?'tabbar1':'tabbar0'}}" bindtap="switch" data-current="4">Ai帮选</view>
+	</view>
+</view>
+
+<view style="height: 130rpx;"></view>
+
+<!-- 订单列表 -->
+<block wx:for="{{students}}" wx:key="unique">
+	<view class="List" wx:if="{{current==1 || current==2}}">
+		<image class="list_head" src="{{item.user.avatarUrl}}" mode="aspectFill"></image>
+		<view class="list_message">
+			<view class="list_name">{{item.Name}}</view>
+			<view class="list_orderID">{{item.order_id}}</view>
+			<view class="list_orderID">{{item.university.name}}</view>
+			<view class="list_orderID">毕业院校：{{item.school}}</view>
+			<view class="list_orderID">班主任：{{item.teacher}}</view>
+		</view>
+		<view class="pay_price">￥{{item.fee.sign_up}}</view>
+	</view>
+	<view class="List" wx:else>
+		<image class="list_head" src="{{item.avatarUrl}}" mode="aspectFill"></image>
+		<view class="list_message">
+			<view class="list_name">{{item.Name}}</view>
+			<view class="list_orderID">收藏：{{item.bookmark?"√已使用":"没有使用收藏功能"}}</view>
+			<view class="list_orderID">Ai帮选：{{item.ai?"√已使用":"没有使用Ai帮选功能"}}</view>
+		</view>
+	</view>
+</block>

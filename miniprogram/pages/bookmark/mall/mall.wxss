@@ -1,0 +1,114 @@
+/* pages/help/mall/mall.wxss *//* logo标题和购物车 */
+.Top{
+  width: 94%;
+  padding: 0 3% 2% 3%;
+  background-color: #ffffff;
+  position: fixed;
+  display: flex;
+  z-index: 99999;
+}
+
+.top_title{
+  width: 80rpx;
+  margin-top: 15rpx;
+}
+
+.top_title_Text{
+  width: 80rpx;
+  font-weight: bold;
+  font-size: 32rpx;
+  color: #fe2121;
+  text-align: center;
+  line-height: 30rpx;
+}
+
+.top_title_text{
+  width: 80rpx;
+  font-weight: 300;
+  font-size: 32rpx;
+  color: #ff7d7d;
+  text-align: center;
+  line-height: 30rpx;
+}
+
+.top_mall{
+  width: 50rpx;
+  height: 50rpx;
+  padding: 16rpx 0 16rpx 22rpx;
+}
+
+/* 搜索 */
+.search {
+  width: 545rpx;
+  border-radius: 41rpx;
+  border: 1rpx solid #1f1f1d;
+  display: flex;
+}
+
+.search_icon {
+  height: 40rpx;
+  width: 40rpx;
+  margin: 20rpx 20rpx 20rpx 35rpx;
+}
+
+.search_input {
+  width: 450rpx;
+  height: 80rpx;
+  font-size: 28rpx;
+}
+
+/* 商品 */
+.Mall{
+  width: 96%;
+  margin: 120rpx 2% 2% 2%;
+}
+
+.mall{
+  width: 48%;
+  margin: 1%;
+  background-color: #ffffff;
+  float: left;
+  border-radius: 10rpx;
+}
+
+.mall_img{
+  width: 100%;
+  height: 345rpx;
+  border-top-left-radius: 10rpx;
+  border-top-right-radius: 10rpx;
+}
+
+.mall_name{
+  width: 92%;
+  margin: 5rpx 4%;
+  font-size: 30rpx;
+  line-height: 35rpx;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mall_price{
+  width: 92%;
+  margin: 0rpx 4%;
+  font-size: 35rpx;
+  line-height: 40rpx;
+  font-weight: bold;
+  color: #2c66a8;
+}
+
+.mall_price_say{
+  font-size: 23rpx;
+}
+
+.original{
+  width: 92%;
+  margin: 5rpx 4%;
+  font-size: 25rpx;
+  color: #6a6a6a;
+  text-decoration:line-through;
+  font-weight: 300;
+}
+

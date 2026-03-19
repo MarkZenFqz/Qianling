@@ -1,0 +1,82 @@
+<!--pages/home/home.wxml-->
+<!-- 背景图 -->
+<swiper autoplay="true" class="swiper" circular="true">
+  <swiper-item wx:for="{{3}}" wx:key="unique">
+    <image class="swiper" src="cloud://tutor-0gg1frnj9b400134.7475-tutor-0gg1frnj9b400134-1317032109/素材/swiper{{index}}.png" mode="aspectFill"></image>
+  </swiper-item>
+</swiper>
+
+<!-- logo标题和购物车 -->
+<view class="Top">
+  <view class="top_title">
+    <view class="top_title_Text">黔灵家教</view>
+    <view class="top_title_text">Qianling tutor</view>
+  </view>
+  <picker mode="selector" bindchange="location" range="{{location_range}}">
+    <view class="top_Location">
+      <view class="top_location_text">{{location}}</view>
+      <image class="top_location" src="/images/location.png"></image>
+    </view>
+  </picker>
+</view>
+
+<!-- 搜索框 -->
+<navigator url="/pages/home/search/search" class="search">
+  <image class="search_icon" src="/images/search.png"></image>
+  <input disabled="true" class="search_input" placeholder="搜索家教、学科或院校"></input>
+</navigator>
+
+<!-- 分类 -->
+<view class="Tabbar">
+  <scroll-view scroll-x="true" class="Scroll">
+    <navigator url="/pages/home/search/search?scene={{item}}" wx:for="{{discipline}}" wx:key="unique" class="tabbar0">{{item}}</navigator>
+  </scroll-view>
+</view>
+
+<!-- 家教 -->
+<navigator url="/pages/home/detail/detail?scene={{item._id}}" class="Teacher" wx:for="{{teacher}}" wx:key="unique">
+  <view class="teacher_Title">
+    <image class="teacher_logo" src="{{item.cover}}" mode="aspectFill"></image>
+    <view class="teacher_Name">
+      <text class="teacher_name">{{item.name}} </text>
+      <text class="teacher_discipline">
+        <block wx:for="{{item.discipline}}" wx:key="unique" wx:for-item="itm"> {{itm.grade}}</block>
+      </text>
+    </view>
+  </view>
+  <view class="teacher_Price">
+    <text class="teacher_price_say">￥</text>
+    <text class="teacher_price">{{item.price}}</text>
+    <text class="teacher_price_say">/小时</text>
+  </view>
+  <view class="teacher_Content">
+    <image class="teacher_bg" src="{{item.life[0]}}" mode="aspectFill"></image>
+    <view class="teacher_Text">
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/location.png"></image>
+        <view class="teacher_address">{{item.address}}</view>
+      </view>
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/degree.png"></image>
+        <view class="teacher_school">
+          <block wx:if="{{item.educational[2].school}}">{{item.educational[2].school}}(博士) </block>
+          <block wx:if="{{item.educational[1].school}}">{{item.educational[1].school}}(硕士) </block>
+          <block wx:if="{{item.educational[0].school}}">{{item.educational[0].school}}(本科) </block>
+        </view>
+      </view>
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/idea.png"></image>
+        <view class="teacher_intro">{{item.idea}}</view>
+      </view>
+      <view class="teacher_List" style="margin-left: 10rpx;">
+        <image class="teacher_score" wx:for="{{item.score%1==0?(item.score):(item.score-1)}}" wx:key="unique" src="/images/score2.png"></image>
+        <image class="teacher_score" wx:if="{{item.score%1>0?true:false}}" wx:key="unique" src="/images/score1.png"></image>
+        <image class="teacher_score" wx:for="{{item.score%1==0?(5-item.score):(5-(item.score+1))}}" wx:key="unique"v src="/images/score0.png"></image>
+        <view class="teacher_score_number">（{{item.score}}分）</view>
+      </view>
+    </view>
+  </view>
+</navigator>
+
+<!-- 辅助线 -->
+<view style="height: 100rpx;"></view>

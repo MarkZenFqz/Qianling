@@ -1,0 +1,81 @@
+{
+  "pages": [
+    "pages/home/home",
+    "pages/home/login/login",
+    "pages/home/detail/detail",
+    "pages/home/search/search",
+
+    "pages/bookmark/bookmark",
+    "pages/bookmark/mall/mall",
+    "pages/bookmark/mall/detail/detail",
+    "pages/bookmark/mall/order/order",
+
+    "pages/course/course",
+    "pages/course/detail/detail",
+
+    "pages/my/my",
+    "pages/my/integral/integral",
+    "pages/my/diagnosis/diagnosis",
+    "pages/my/report/report",
+    "pages/my/help/help",
+    "pages/my/teacher/teacher",
+    "pages/my/teacher/pay/pay",
+    "pages/my/teacher/add/add",
+    "pages/my/teacher/settle/settle",
+    "pages/my/manager/manager",
+    "pages/my/manager/shop/shop",
+    "pages/my/manager/shop/add/add",
+    "pages/my/manager/shop/edit/edit",
+    "pages/my/manager/teacher/teacher",
+    "pages/my/manager/order/order",
+    "pages/my/manager/course/course",
+    "pages/my/manager/report/report"
+  ],
+  "window": {
+    "backgroundColor": "#ffffff",
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTitleText": "黔灵家教",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/home/home",
+        "text": "首页",
+        "iconPath": "images/home0.png",
+        "selectedIconPath": "images/home1.png"
+      },
+      {
+        "pagePath": "pages/bookmark/bookmark",
+        "text": "收藏",
+        "iconPath": "images/bookmark0.png",
+        "selectedIconPath": "images/bookmark1.png"
+      },
+      {
+        "pagePath": "pages/course/course",
+        "text": "课程",
+        "iconPath": "images/course0.png",
+        "selectedIconPath": "images/course1.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我的",
+        "iconPath": "images/my0.png",
+        "selectedIconPath": "images/my1.png"
+      }
+    ],
+    "color": "#000000",
+    "selectedColor": "#fe2121"
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的效果展示"
+    }
+  },
+  "sitemapLocation": "sitemap.json"
+}

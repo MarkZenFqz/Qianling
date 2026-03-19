@@ -1,0 +1,248 @@
+/* pages/home/home.wxss */
+.swiper {
+  width: 100%;
+  height: 300rpx;
+}
+
+/* logo标题和购物车 */
+.Top{
+  width: 90%;
+  margin: 5%;
+  display: flex;
+}
+
+.top_title{
+  width: 338rpx;
+}
+
+.top_title_Text{
+  width: 338rpx;
+  font-weight: bold;
+  font-size: 32rpx;
+  color: #fe2121;
+}
+
+.top_title_text{
+  width: 338rpx;
+  font-weight: 300;
+  font-size: 28rpx;
+  color: #ff7d7d;
+}
+
+.top_Location{
+  width: 338rpx;
+  display: flex;
+}
+
+.top_location{
+  width: 30rpx;
+  height: 30rpx;
+  margin: 10rpx 0;
+}
+
+.top_location_text{
+  width: 308rpx;
+  font-weight: 300;
+  text-align: right;
+  font-size: 28rpx;
+  color: #2c2c2c;
+  line-height: 50rpx;
+}
+
+/* 搜索 */
+.search {
+  width: 90%;
+  margin: 0 5% 5% 5%;
+  border-radius: 41rpx;
+  border: 1rpx solid #1f1f1d;
+  display: flex;
+}
+
+.search_icon {
+  height: 40rpx;
+  width: 40rpx;
+  margin: 20rpx 20rpx 20rpx 35rpx;
+}
+
+.search_input {
+  width: 580rpx;
+  height: 80rpx;
+  font-size: 28rpx;
+}
+
+/* 通过学科进行区分 滚动菜单 */
+.Scroll {
+  height: 100rpx;
+  width: 96%;
+  margin: 0 2%;
+  white-space: nowrap;
+}
+
+.tabbar0 {
+  padding: 0 25rpx;
+  font-size: 30rpx;
+  color: #2c2c2c;
+  background-color: #f0f0f0;
+  border-radius: 25rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  display: inline-block;
+  margin-left: 25rpx;
+}
+
+.tabbar1 {
+  padding: 0 25rpx;
+  font-size: 30rpx;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #fe2121;
+  border-radius: 25rpx;
+  height: 80rpx;
+  line-height: 80rpx;
+  display: inline-block;
+  margin-left: 25rpx;
+}
+
+/* 学校列表 */
+.Teacher {
+  width: 86%;
+  margin: 3% 5% 0 5%;
+  padding: 2%;
+  position: relative;
+}
+
+.teacher_Title{
+  width: 630rpx;
+  display: flex;
+}
+
+.teacher_logo{
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+}
+
+.teacher_Name {
+  width: 550rpx;
+  margin-left: 20rpx;
+}
+
+.teacher_name {
+  font-size: 32rpx;
+  font-weight: 600;
+  line-height: 60rpx;
+}
+
+.teacher_discipline {
+  font-size: 32rpx;
+  font-weight: 300;
+  line-height: 60rpx;
+}
+
+.teacher_Content{
+  width: 645rpx;
+  display: flex;
+  margin-top: 10rpx;
+}
+
+.teacher_bg{
+  width: 200rpx;
+  height: 200rpx;
+  border-radius: 20rpx;
+}
+
+/* 价格 */
+.teacher_Price {
+  position: absolute;
+  right: 0;
+  top: 20rpx;
+  text-align: right;
+}
+
+.teacher_price {
+  font-size: 32rpx;
+  color: #1CCC89;
+  font-weight: bold;
+  line-height: 30rpx;
+}
+
+.teacher_price_say {
+  font-size: 25rpx;
+  color: #1CCC89;
+  font-weight: 300;
+  line-height: 30rpx;
+}
+
+.teacher_Text{
+  width: 445rpx;
+}
+
+.teacher_List{
+  width: 445rpx;
+  display: flex;
+  padding: 5rpx 0;
+}
+
+.teacher_icon{
+  width: 30rpx;
+  height: 30rpx;
+  margin: 0 10rpx;
+}
+
+.teacher_address{
+  width: 395rpx;
+  font-size: 27rpx;
+  line-height: 30rpx;
+  color: #555555;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teacher_school{
+  width: 395rpx;
+  font-size: 25rpx;
+  line-height: 30rpx;
+  color: #666666;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teacher_intro{
+  width: 395rpx;
+  line-height: 30rpx;
+  font-size: 25rpx;
+  color: #888888;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teacher_score {
+	width: 30rpx;
+	height: 30rpx;
+	margin: 0 5rpx;
+	float: left;
+}
+
+.teacher_score_number {
+  line-height: 35rpx;
+  height: 35rpx;
+	margin: 0 5rpx;
+  float: left;
+  font-size: 22rpx;
+  color: #888888;
+}
+
+.end{
+  font-size: 25rpx;
+  color: #aaaaaa;
+  text-align: center;
+}

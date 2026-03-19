@@ -1,0 +1,143 @@
+<!--pages/mine/manager/mall/add/add.wxml-->
+<form bindsubmit='formSubmit'>
+
+  <button open-type="contact" class="contact">如果没有正装照片，建议使用毕业照或者正面照</button>
+
+  <view class='List'>
+    <view class="title">正装照片</view>
+    <scroll-view scroll-x="{{true}}" wx:if="{{!mall}}" class='list'>
+      <image wx:if="{{cover.temp}}" mode='aspectFill' class='photo' src='{{cover.temp}}' bindtap='previewCover'></image>
+      <image wx:else bindtap='upCover' class='icon' src='/images/camera.png'></image>
+    </scroll-view>
+  </view>
+
+  <view class='List'>
+    <view class="title">生活照片</view>
+    <scroll-view scroll-x="{{true}}" wx:if="{{!mall}}" class='list'>
+      <image wx:for="{{detail.temp}}" wx:key="unique" mode='aspectFill' class='photo' data-index='{{index}}'
+        src='{{item}}' bindtap='previewDetail' bindlongpress="deleteDetail"></image>
+      <image wx:if="{{detail.temp.length<9}}" bindtap='upDetail' class='icon' src='/images/camera.png'></image>
+    </scroll-view>
+  </view>
+
+  <view class="contact">生活照片建议使用毕业照、给学生辅导、获奖等优势照片</view>
+
+  <view style="height: 30rpx;"></view>
+  <view class='List'>
+    <view class="title">真实姓名</view>
+    <input name="name" class="list" maxlength="30" placeholder="请输入真实姓名"></input>
+  </view>
+
+  <!-- <view class='List'>
+    <view class="title">身份证号码</view>
+    <input name="idcard" class="list" type="idcard" maxlength="18" placeholder="请输入身份证号码"></input>
+  </view>
+  <view class='List'>
+    <view class="title">身份证照片</view>
+    <scroll-view scroll-x="{{true}}" class='list'>
+      <image bindtap='upIdcard' data-index="0" class='idcard_icon' bindlongpress='previewIdcard' mode="aspectFill" src='{{idcard.temp[0]}}'></image>
+      <image bindtap='upIdcard' data-index="1" class='idcard_icon' bindlongpress='previewIdcard' mode="aspectFill" src='{{idcard.temp[1]}}'></image>
+    </scroll-view>
+  </view> -->
+
+  <view style="height: 30rpx;"></view>
+
+  <button open-type="getPhoneNumber" bindgetphonenumber="getPhoneNumber" class='List' style="width: 100%;">
+    <view class="title">联系电话</view>
+    <input name="phone" class="list" disabled="true" placeholder="联系电话（国外请）" value="{{phone}}"></input>
+  </button>
+
+  <view class='List'>
+    <view class="title">辅导学科</view>
+    <scroll-view scroll-x="true" class="list">
+      <view class="discipline" bindtap="del_discipline" data-index="{{index}}" wx:for="{{discipline}}" wx:key="unique">{{item.year}}{{item.subject}}</view>
+      <picker wx:if="{{discipline.length<2}}" mode="multiSelector" bindchange="bindChange" bindcolumnchange="bindColumnChange" range="{{discipline_range}}" style="display: inline-block;">
+        <view class="range">添加学科</view>
+      </picker>
+    </scroll-view>
+  </view>
+
+  <view class='List'>
+    <view class="title">费用/小时</view>
+    <input name="price" class="list" type="digit" maxlength="10" placeholder="请输入你的教学多少钱一个小时"></input>
+  </view>
+
+  <!-- <view class='List'>
+    <view class="title">教师资格证</view>
+    <scroll-view scroll-x="{{true}}" class='list'>
+      <image wx:for="{{teacher.temp}}" wx:key="unique" mode='aspectFill' class='photo' data-index='{{index}}'
+        src='{{item}}' bindtap='previewTeacher' bindlongpress="deleteTeacher"></image>
+      <image wx:if="{{teacher.temp.length<9}}" bindtap='upTeacher' class='icon' src='/images/add.png'></image>
+    </scroll-view>
+  </view> -->
+
+  <!-- 学历 -->
+  <view class="Excel_Title">学历<text style="font-size: 25rpx; color: #555555; font-weight: 300;">至少上传一个学历，证明照片：学生证/毕业证/学信网截图</text></view>
+  <view class="Excel" wx:for="{{educational}}" wx:key="unique"
+    style="border-top: {{index==0?'1rpx':'0'}} solid #555555;">
+    <view class="excel_title">{{item.title[0]=="硕"?"硕士":item.title[0]=="博"?"博士":item.title}}</view>
+    <view class="excel_text" style="color: {{item.school?'#000000':'#555555'}};" bindtap="add_school" data-school="{{item.school}}" data-index="{{index}}">{{item.school?item.school:"请输入学校全称"}}</view>
+    <image class="excel_image" src="{{item.image.temp}}" bindtap="upEducational" data-index="{{index}}" mode="aspectFill"></image>
+  </view>
+
+  <view style="height: 30rpx;"></view>
+
+  <view class='List'>
+    <view class="title">教学理念</view>
+    <input name="idea" class="list" placeholder="你的教学理念+自我简介（10~140字）"></input>
+  </view>
+  <picker mode="region" level="sub-district" bindchange="address">
+    <view class='List'>
+      <view class="title">当前居住</view>
+      <input disabled="true" class="list" placeholder="请输入选择你的位置" value="{{address}}"></input>
+    </view>
+  </picker>
+  <button open-type="contact" class="contact">国外家教请点击此处告知客服</button>
+
+  <view class="File">
+    <text>确认既表示已阅读并同意</text>
+    <text class="file" bindtap="file0">《用户服务协议》</text>
+    <text class="file" bindtap="file1">《隐私政策》</text>
+  </view>
+
+  <button wx:if="{{load}}" style="color: #2c2c2c; background-color: #555555;" class='send'>提交中…</button>
+  <button wx:else form-type='submit' class='send'>确认</button>
+</form>
+
+<view class="Step_title">生活照片</view>
+<view class="Step" style="margin-top: 25rpx;">
+  <view class="step">
+    <view class="step_index">★</view>
+  </view>
+  <view class="text">正装照片、生活照片中尽量选择教学时候的生活照片、有教师资格证的可以上传教师资格证照片</view>
+</view>
+
+<view class="Step_title">教学理念模板</view>
+<view class="Step" style="margin-top: 25rpx;">
+  <view class="step">
+    <view class="step_index">1</view>
+    <view class="step_line" style="height: 100rpx;"></view>
+  </view>
+  <view class="text"><text user-select="true">以学生为中心：尊重并关注每个学生的个体差异，注重激发学生的学习兴趣和潜力，培养学生的自主学习能力和自信心。
+	</text></view>
+</view>
+<view class="Step">
+  <view class="step">
+    <view class="step_index">2</view>
+    <view class="step_line" style="height: 100rpx;"></view>
+  </view>
+  <view class="text"><text user-select="true">注重学科基础：注重学科基础知识的教学，帮助学生打好学科学习的坚实基础，同时培养学生的学科思维和解决问题的能力。</text></view>
+</view>
+<view class="Step">
+  <view class="step">
+    <view class="step_index">3</view>
+    <view class="step_line" style="height: 100rpx;"></view>
+  </view>
+  <view class="text"><text user-select="true">培养学科思维：注重培养学生的学科思维和解决问题的能力，引导学生学会分析和解决问题，提高学生的学科能力和综合素质。</text></view>
+</view>
+<view class="Step">
+  <view class="step">
+    <view class="step_index">4</view>
+  </view>
+  <view class="text"><text user-select="true">鼓励创新思维：鼓励学生勇于创新和探索，培养学生的创新思维和创造能力，引导学生走向更深入的学习和研究。</text></view>
+</view>

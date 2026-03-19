@@ -1,0 +1,76 @@
+/* pages/help/mall/order/order.wxss */
+page{
+  background-color: #f6f6f6;
+}
+
+.Order {
+  width: 94%;
+  padding: 3%;
+  background: #ffffff;
+  margin-top: 25rpx;
+}
+
+.store{
+  line-height: 50rpx;
+  padding-bottom: 20rpx;
+  font-size: 30rpx;
+  font-weight: bold;
+}
+
+.order {
+  display: flex;
+  width: 100%;
+}
+
+.order_image {
+  width: 180rpx;
+  height: 180rpx;
+  border-radius: 10rpx;
+  background-color: #f6f6f6;
+}
+
+.order_Text {
+  width: 505rpx;
+  margin-left: 20rpx
+}
+
+.order_name {
+  width: 100%;
+  font-size: 32rpx;
+  line-height: 35rpx;
+  margin-bottom: 10rpx;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.order_price {
+  line-height: 45rpx;
+  font-size: 35rpx;
+  color: #2c66a8;
+  font-weight: bold;
+}
+
+.order_price_integral {
+  font-size: 25rpx;
+  font-weight: 300;
+}
+
+.order_state {
+  color: #fe2121;
+  border-radius: 5rpx;
+  line-height: 30rpx;
+  font-size: 25rpx;
+  margin-bottom: 10rpx;
+}
+
+.order_address {
+  font-size: 25rpx;
+  line-height: 30rpx;
+  color: #555555;
+  background-color: #f6f6f6;
+  padding: 2%;
+  width: 96%;
+  border-radius: 10rpx;
+}

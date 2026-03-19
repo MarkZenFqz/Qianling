@@ -1,0 +1,4 @@
+<!--pages/my/set/help/help.wxml-->
+<view class="Text">
+  <text>小程序一共使用了三个主要页面功能，分别是首页、订单、我的；购买的商品会在订单中展示</text>
+</view>

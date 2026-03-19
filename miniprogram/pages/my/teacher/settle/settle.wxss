@@ -1,0 +1,192 @@
+/* pages/mine/manager/mall/add/add.wxss */
+page {
+  background-color: #f6f6f6;
+}
+
+.contact {
+  width: 98%;
+  line-height: 30rpx;
+  height: 30rpx;
+  font-size: 18rpx;
+  color: #888888;
+  text-align: right;
+  padding: 0 1%;
+}
+
+.List {
+  width: 94%;
+  padding: 0 3%;
+  display: flex;
+  border-bottom: 1rpx solid #f0f0f0;
+  background-color: #ffffff;
+}
+
+.title {
+  width: 22%;
+  line-height: 100rpx;
+  text-align: center;
+  font-size: 30rpx;
+}
+
+.list {
+  width: 78%;
+  line-height: 100rpx;
+  height: 100rpx;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.photo {
+  width: 80rpx;
+  height: 80rpx;
+  margin: 10rpx 5rpx;
+  display: inline-block;
+}
+
+.icon {
+  width: 50rpx;
+  height: 50rpx;
+  margin: 10rpx 5rpx;
+  border: 1rpx solid #808980;
+  padding: 14rpx;
+  display: inline-block;
+}
+
+.idcard_icon {
+  width: 100rpx;
+  height: 80rpx;
+  margin: 10rpx 5rpx;
+  display: inline-block;
+}
+
+/* 学科选择范围 */
+.discipline {
+  padding: 0 15rpx;
+  line-height: 50rpx;
+  margin: 24rpx 10rpx;
+  font-size: 25rpx;
+  border: 1rpx solid #555555;
+  border-radius: 10rpx;
+  display: inline-block;
+}
+
+/* 属性 */
+.Excel_Title {
+  width: 692rpx;
+  margin: 40rpx 30rpx 15rpx 30rpx;
+  font-weight: bold;
+  font-size: 32rpx;
+}
+
+.Excel {
+  width: 702rpx;
+  margin: 0 25rpx;
+  display: flex;
+  border-bottom: 1rpx solid #555555;
+}
+
+.excel_title {
+  font-weight: bold;
+  font-size: 28rpx;
+  width: 122rpx;
+  line-height: 80rpx;
+  text-align: center;
+  border-right: 1rpx solid #555555;
+  border-left: 1rpx solid #555555;
+}
+
+.excel_text {
+  padding: 0rpx 10rpx;
+  line-height: 80rpx;
+  width: 435rpx;
+  color: #555555;
+  border-right: 1rpx solid #555555;
+}
+
+.excel_image {
+  width: 125rpx;
+  height: 80rpx;
+  border-right: 1rpx solid #555555;
+}
+
+/* 服务协议 */
+.File {
+  width: 100%;
+  font-size: 25rpx;
+  color: #80899a;
+  text-align: center;
+  margin-top: 35rpx;
+}
+
+.file {
+  color: #0BB199;
+}
+
+.send {
+  background-color: #000000;
+  color: #ffffff;
+  text-align: center;
+  line-height: 88rpx;
+  height: 88rpx;
+  width: 60%;
+  margin: 20%;
+  font-size: 32rpx;
+}
+
+.send {
+  width: 80%;
+  margin: 0 10% 10% 10%;
+  background-color: #008600;
+  text-align: center;
+  line-height: 90rpx;
+  height: 90rpx;
+  font-size: 30rpx;
+  color: #ffffff;
+}
+
+/* 步骤 */
+.Step_title {
+  width: 90%;
+  margin: 5% 5% 0 5%;
+  font-size: 32rpx;
+  font-weight: 800;
+}
+
+.Step {
+  width: 90%;
+  margin: 0 5%;
+  display: flex;
+  font-size: 0;
+}
+
+.step {
+  width: 75rpx;
+}
+
+.step_index {
+  width: 35rpx;
+  height: 35rpx;
+  margin: 0 20rpx;
+  border-radius: 50%;
+  border-radius: 50%;
+  background-color: #1CCC89;
+  color: #f0f0f0;
+  font-size: 25rpx;
+  line-height: 35rpx;
+  font-weight: bold;
+  text-align: center;
+}
+
+.step_line {
+  width: 3rpx;
+  margin: 0 36rpx;
+  height: 100rpx;
+  background-color: #1CCC89;
+}
+
+.text {
+  width: 600;
+  font-size: 25rpx;
+  line-height: 35rpx;
+  color: #555555;
+}

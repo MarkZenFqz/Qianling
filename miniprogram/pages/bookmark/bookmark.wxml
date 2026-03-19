@@ -1,0 +1,52 @@
+<!--pages/bookmark/bookmark.wxml-->
+<!-- 家教收藏 -->
+<navigator url="/pages/home/detail/detail?scene={{item.teacher._id}}" class="Teacher" wx:for="{{bookmark}}" wx:key="unique">
+  <view class="teacher_Title">
+    <image class="teacher_logo" src="{{item.teacher.cover}}" mode="aspectFill"></image>
+    <view class="teacher_Name">
+      <text class="teacher_name">{{item.teacher.name}} </text>
+      <text class="teacher_discipline" wx:for="{{item.teacher.discipline}}" wx:key="unique" wx:for-item="itm"> {{itm.grade}}</text>
+    </view>
+  </view>
+  <view class="teacher_Price">
+    <text class="teacher_price_say">￥</text>
+    <text class="teacher_price">{{item.teacher.price}}</text>
+    <text class="teacher_price_say">/小时</text>
+  </view>
+  <view class="teacher_Content">
+    <image class="teacher_bg" src="{{item.teacher.life[0]}}" mode="aspectFill"></image>
+    <view class="teacher_Text">
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/location.png"></image>
+        <view class="teacher_address">{{item.teacher.address}}</view>
+      </view>
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/degree.png"></image>
+        <view class="teacher_school">
+          <block wx:if="{{item.teacher.educational[2].school}}">{{item.teacher.educational[2].school}}(博士) </block>
+          <block wx:if="{{item.teacher.educational[1].school}}">{{item.teacher.educational[1].school}}(硕士) </block>
+          <block wx:if="{{item.teacher.educational[0].school}}">{{item.teacher.educational[0].school}}(本科) </block>
+        </view>
+      </view>
+      <view class="teacher_List">
+        <image class="teacher_icon" src="/images/idea.png"></image>
+        <view class="teacher_intro">{{item.teacher.idea}}</view>
+      </view>
+      <view class="teacher_List" style="margin-left: 10rpx;">
+        <image class="teacher_score" wx:for="{{item.teacher.score%1==0?(item.teacher.score):(item.teacher.score-1)}}" wx:key="unique" src="/images/score2.png"></image>
+        <image class="teacher_score" wx:if="{{item.teacher.score%1>0?true:false}}" wx:key="unique" src="/images/score1.png"></image>
+        <image class="teacher_score" wx:for="{{item.teacher.score%1==0?(5-item.teacher.score):(5-(item.teacher.score+1))}}" wx:key="unique"v src="/images/score0.png"></image>
+        <view class="teacher_score_number">（{{item.teacher.score}}分）</view>
+      </view>
+    </view>
+  </view>
+</navigator>
+
+<image class="none" wx:if="{{bookmark.length==0}}" src="/images/none.png"></image>
+
+<view class="Search_label">
+  <navigator url="/pages/home/search/search?scene={{item}}" wx:for="{{label}}" wx:key="unique" class="label">{{item}}</navigator>
+</view>
+
+<!-- 辅助线 -->
+<view style="height: 100rpx;"></view>

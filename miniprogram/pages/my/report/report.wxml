@@ -1,0 +1,32 @@
+<!--pages/my/report/report.wxml-->
+<form bindsubmit='submit'>
+
+  <view style="height: 20rpx;"></view>
+  <view class='List'>
+    <view class="title">家教</view>
+    <input name="name" class="list" maxlength="10" placeholder="请输入家教姓名"></input>
+  </view>
+
+  <view style="height: 20rpx;"></view>
+
+  <view class='List'>
+    <view class="title">说明</view>
+    <input name="say" class="list" maxlength="-1" placeholder="举报详细说明"></input>
+  </view>
+
+  <view class='List'>
+    <view class="title">证明</view>
+    <scroll-view scroll-x="{{true}}" class='list'>
+      <image wx:for="{{detail.temp}}" wx:key="unique" mode='aspectFill' class='photo' data-index='{{index}}'
+        src='{{item}}' bindtap='previewDetail' bindlongpress="deleteDetail"></image>
+      <image wx:if="{{detail.temp.length<9}}" bindtap='upDetail' class='icon' src='/images/camera.png'></image>
+    </scroll-view>
+  </view>
+
+  <view class='explain'>一经查实，永久封号，举报人信息绝对保密</view>
+  <button wx:if="{{submit}}" class='send'>提交成功</button>
+  <button wx:elif="{{load}}" style="background-color: #f0f0f0;" class='send'>提交中</button>
+  <button wx:else form-type='submit' class='send'>确认</button>
+</form>
+
+<view style="height: 120rpx"></view>

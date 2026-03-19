@@ -1,0 +1,160 @@
+<!--pages/position/position.wxml-->
+<!-- 教学科目、教学费用 -->
+<view class="Discipline">
+  <view class="discipline">
+    <view class="discipline_grade" wx:for="{{teacher.discipline}}" wx:key="unique">{{item.grade}} </view>
+  </view>
+  <view class="price"><text style="font-size: 25rpx;">¥</text>{{teacher.price}}<text
+      style="font-size: 25rpx;">/小时</text></view>
+</view>
+
+<!-- 地理位置 -->
+<view class="Address">
+  <image class="address_icon" src="/images/location.png"></image>
+  <view class="address_text">{{teacher.address}}</view>
+</view>
+
+<!-- 学历 -->
+<view class="University">
+  <view class="university" wx:if="{{teacher.educational[2].school}}">{{teacher.educational[2].school}}（博士）</view>
+  <view class="university" wx:if="{{teacher.educational[1].school}}">{{teacher.educational[1].school}}（硕士）</view>
+  <view class="university" wx:if="{{teacher.educational[0].school}}">{{teacher.educational[0].school}}（本科）</view>
+</view>
+
+<!-- 教师头像、姓名、评分 -->
+<view class="Teacher">
+  <image class="teacher_avatar" src="{{teacher.cover}}" mode="aspectFill"></image>
+  <view class="teacher_name">{{teacher.name}}老师</view>
+  <image class="teacher_certification" src="/images/certification.png"></image>
+  <view class="teacher_Score">
+    <image class="teacher_score" wx:for="{{teacher.score%1==0?(teacher.score):(teacher.score-1)}}" wx:key="unique"
+      src="/images/score2.png"></image>
+    <image class="teacher_score" wx:if="{{teacher.score%1>0?true:false}}" wx:key="unique" src="/images/score1.png">
+    </image>
+    <image class="teacher_score" wx:for="{{teacher.score%1==0?(5-teacher.score):(5-(teacher.score+1))}}" wx:key="unique"
+      src="/images/score0.png"></image>
+    <view class="teacher_score_number">（{{teacher.score}}分）</view>
+  </view>
+</view>
+
+<!-- 生活照片 -->
+<scroll-view scroll-x="true" class="Scroll">
+  <image class="scroll" bindtap="view_image" data-index="{{index}}" wx:for="{{images}}" wx:key="unique" src="{{item}}"
+    mode="aspectFill"></image>
+</scroll-view>
+
+<!-- 教学理念 -->
+<view class="title">教学理念</view>
+<view class="idea"><text user-select="true">{{teacher.idea}}</text></view>
+
+<!-- 课程 -->
+<view class="title">近期课程</view>
+<view class="Course">
+  <!-- 范围、开始时间和结束时间 -->
+  <block wx:for="{{course}}" wx:key="unique">
+    <view class="course" bindtap="{{item.make?'none':'course'}}" data-index="{{index}}"
+      style="border: 3rpx solid {{item.make?'#666666':'#1CCC89'}}">
+      <view class="course_title">{{item.day}}</view>
+      <view class="course_year">{{item.Year_month_day}}</view>
+      <view class="course_time">{{item.time.start}}~{{item.time.end}}</view>
+      <view class="course_range"><text wx:for="{{item.range}}" wx:key="unique" wx:for-item="itm">{{itm}} </text></view>
+    </view>
+  </block>
+</view>
+
+<!-- 家教步骤 -->
+<view class="title">家教流程</view>
+
+<view class="Step" style="margin-top: 25rpx;">
+  <view class="step">
+    <view class="step_index">1</view>
+    <view class="step_line" style="height: 70rpx;"></view>
+  </view>
+  <view class="text">预约课程，填写年级学科，选择上课时间及地点（可选择网课）</view>
+</view>
+<view class="Step">
+  <view class="step">
+    <view class="step_index">2</view>
+    <view class="step_line" style="height: 70rpx;"></view>
+  </view>
+  <view class="text">家教接到课程预约以后，根据年级学科准备教案</view>
+</view>
+<view class="Step">
+  <view class="step">
+    <view class="step_index">3</view>
+    <view class="step_line" style="height: 100rpx;"></view>
+  </view>
+  <view class="text">家教上门/网课教学，对于学生的首次教学，家教会先了解学生的学习情况以及相关薄弱点，进行针对性教学</view>
+</view>
+<view class="Step">
+  <view class="step">
+    <view class="step_index">4</view>
+    <!-- <view class="step_line" style="height: 70rpx;"></view> -->
+  </view>
+  <view class="text">完成教学，家长对家教老师进行点评，点评将会获得积分，积分可用于<text style="color: #1CCC89;" bindtap="mall">积分商城</text>兑换学习和生活用品
+  </view>
+</view>
+
+<!-- 底部分享、收藏、预约上课 -->
+<view class="Tabbar">
+  <button open-type="share" class="tabbar">
+    <image class="tabbar_icon" src="/images/share.png"></image>
+    <view class="tabbar_text">分享</view>
+  </button>
+  <view class="tabbar" bindtap="bookmark">
+    <image class="tabbar_icon" src="/images/bookmark{{bookmark}}.png"></image>
+    <view class="tabbar_text">收藏</view>
+  </view>
+  <view class="tabbar_make" bindtap="spring">预约课程</view>
+</view>
+
+
+<!-- 背景色 -->
+<view class="bg_black" bindtap="close_spring" wx:if="{{show_spring}}"></view>
+
+<!-- 弹起支付 -->
+<view class="Spring" wx:if="{{show_spring}}" catchtouchmove='true'>
+  <scroll-view class="spring" scroll-x="true" scroll-into-view="{{scroll_into_view}}" style="height: 250rpx;">
+    <view class="spring_course" wx:for="{{course}}" wx:key="unique" bindtap="{{item.make?'none':'course'}}"
+      data-index="{{index}}" id="{{'C'+index}}"
+      style="border: 3rpx solid {{item.make?'#666666':'#1CCC89'}}; background-color: {{index==choose?'#1CCC89':'#ffffff'}};">
+      <view class="course_title">{{item.day}}</view>
+      <view class="course_year">{{item.Year_month_day}}</view>
+      <view class="course_time">{{item.time.start}}~{{item.time.end}}</view>
+      <view class="course_range"><text wx:for="{{item.range}}" wx:key="unique" wx:for-item="itm">{{itm}} </text></view>
+    </view>
+  </scroll-view>
+  <view class="spring" bindtap="discipline">上课学科：{{teacher.discipline[discipline_index].grade}}</view>
+  <view class="spring" style="margin: 20rpx 0;">
+    <view class="spring_time">
+      <picker mode="time" bindchange="start" start="{{course[choose].time.start}}" end="{{course[choose].time.end}}">
+        <text>上课时间：{{start}}</text>
+      </picker>
+    </view>
+    <view class="spring_time" bindtap="duration">上课时长：{{duration}}小时</view>
+  </view>
+  <view class="spring">
+    <image class="spring_avatar" src="{{user.avatarUrl}}" mode="aspectFill"></image>
+    <view class="spring_Text">
+      <view class="spring_name" bindtap="edit_name"><text>学生：{{user.Name}}</text></view>
+      <view class="spring_phone">
+        <picker mode="multiSelector" range="{{school}}" bindchange="gradeChange" bindcolumnchange="gradeColumnChange">
+          <text wx:if="{{user.grade.year}}">学年：{{user.grade.year}} {{user.grade.mate}}</text>
+          <text wx:else>学年：请选择学生学年</text>
+        </picker>
+      </view>
+      <button open-type="getPhoneNumber" bindgetphonenumber="getPhoneNumber"
+        class="spring_phone">电话：{{user.phone}}</button>
+      <picker mode="region" bindchange="city" level="sub-district">
+        <view class="spring_city">上课地点：{{user.address.city[0]+user.address.city[1]+user.address.city[2]+user.address.city[3]}}</view>
+      </picker>
+      <view class="spring_address" bindtap="edit_shipping"><text>小区楼/单元/门牌号：{{user.address.shipping}}</text></view>
+    </view>
+  </view>
+  <textarea placeholder="备注（对教师说的话，选填）" auto-height="true" class="spring_note" bindblur="note"></textarea>
+  <view class="pay" wx:if="{{load}}" style="background-color: #f0f0f0;">预约中…</view>
+  <view class="pay" wx:else bindtap="confirm">确认预约 ￥{{teacher.price*duration}}</view>
+</view>
+
+
+<view style="height: 345rpx;"></view>

@@ -1,0 +1,56 @@
+/* pages/face/my/money/money.wxss */
+.pay {
+	width: 94%;
+	margin: 0 3%;
+	padding: 88rpx 0rpx;
+	border-radius: 35rpx;
+	box-shadow: 0 0 15rpx #f0f0f0;
+	background-color: #1CCC89;
+}
+
+.money {
+	width: 100%;
+	line-height: 88rpx;
+	text-align: center;
+	font-size: 77rpx;
+	font-weight: 700;
+	color: #ffffff;
+}
+
+.money_say {
+	width: 100%;
+	text-align: center;
+	font-size: 28rpx;
+	color: #f0f0f0;
+}
+
+/* 列表 */
+.List{
+	width: 90%;
+	margin: 0 2%;
+	padding: 0 3%;
+	display: flex;
+}
+
+.list_icon{
+	width: 50rpx;
+	height: 50rpx;
+	margin: 25rpx;
+}
+
+.list_title{
+	width: 200rpx;
+	line-height: 100rpx;
+}
+
+.list_value{
+	width: 345rpx;
+	line-height: 100rpx;
+	text-align: right;
+}
+
+.right{
+	width: 30rpx;
+	height: 30rpx;
+	margin: 35rpx 0;
+}

@@ -1,0 +1,25 @@
+/* pages/bookmark/bookmark.wxss */
+@import "/pages/home/home.wxss";
+
+
+.none{
+  width: 250rpx;
+  height: 250rpx;
+  margin: 250rpx;
+}
+
+.Search_label{
+  width: 88%;
+  margin: 6%;
+}
+
+.label{
+  padding: 0 25rpx;
+  background-color: #f0f0f0;
+  font-size: 25rpx;
+  border-radius: 20rpx;
+  line-height: 80rpx;
+  height: 80rpx;
+  float: left;
+  margin: 5rpx;
+}

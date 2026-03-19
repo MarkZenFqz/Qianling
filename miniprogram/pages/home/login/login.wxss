@@ -1,0 +1,55 @@
+/* pages/mine/login/login.wxss */
+.background{
+  width: 100%;
+  position: fixed;
+  top: 0rpx;
+  z-index: 99;
+}
+
+.Logo{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.logo{
+  width: 286rpx;
+  height: 286rpx;
+  border-radius: 71.5rpx;
+  z-index: 999;
+  opacity: 0.9;
+}
+
+.YaoBook{
+  position: fixed;
+  text-align: center;
+  width: 500rpx;
+  margin: 125rpx;
+  color: #ffffff;
+  font-size: 32rpx;
+  font-weight: bold;
+  bottom: 0rpx;
+  z-index: 999;
+  opacity: 0.1;
+  background-image:-webkit-linear-gradient(right bottom,#9117EE, #FB1A67, #FF4E33, #FB22B0, #fffc00);
+  -webkit-text-fill-color: transparent; 
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.registered{
+  position: fixed;
+  width: 250rpx;
+  height: 70rpx;
+  line-height: 70rpx;
+  margin: 0 249rpx;
+  border-radius: 7rpx;
+  text-align: center;
+  border: 2rpx solid #FB1A67;
+  color: #FB1A67;
+  font-weight: 700;
+  font-size: 30rpx;
+  z-index: 999;
+  opacity: 0.9;
+}

@@ -1,0 +1,36 @@
+<!--pages/my/shop/shop.wxml-->
+<view class="Store">
+	<image class="store_logo" src="/images/logo.jpg" />
+  <view class="store">
+    <view class="store_name">Qianling tutor</view>
+    <view class="store_intro" bindtap="call">黔灵家教官方积分商城商品管理</view>
+  </view>
+  <view bindtap="add" class="store_edit">添加</view>
+</view>
+
+<!-- 分类 -->
+<scroll-view scroll-x="true" class="Classify">
+  <view class="{{choose_classify=='全部'?'classify1':'classify0'}}" bindtap="choose" data-item="全部">全部</view>
+  <view wx:for="{{classify}}" wx:key="unique" bindtap="choose" bindlongpress="remove_classify" data-index="{{index}}" data-item="{{item.classify}}" class="{{choose_classify==item?'classify1':'classify0'}}">{{item.classify}}</view>
+  <view class="classify0" bindtap="add_classify">+分类</view>
+</scroll-view>
+
+<!-- 商品列表 -->
+<view class="Mall">
+  <view bindtap="more" data-index="{{index}}" wx:for="{{mall}}" wx:key="unique" class="mall">
+    <image class="mall_img" mode="aspectFill" src="{{item.cover}}"></image>
+    <view class="mall_name"><text>{{item.name}}</text></view>
+    <view class="mall_price"><text class="mall_price_say">积分</text>{{item.price}}</view>
+    <view class="Original">
+      <text class="original">销售价￥{{item.original}}</text>
+      <text class="purchase" wx:if="{{item.purchase}}"> {{item.purchase}}</text>
+    </view>
+  </view>
+</view>
+
+<!-- 暂无宝贝 -->
+<view wx:if="{{mall.length<1}}" class="not_mall">暂无宝贝</view>
+
+
+
+

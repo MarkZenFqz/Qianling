@@ -1,0 +1,24 @@
+<!--pages/help/mall/mall.wxml-->
+<!-- logo标题和购物车 -->
+<view class="Top">
+  <view class="top_title">
+    <view class="top_title_Text">{{bank.integral}}</view>
+    <view class="top_title_text">积分</view>
+  </view>
+  <!-- 搜索框 -->
+  <view class="search">
+    <image class="search_icon" src="/images/search.png"></image>
+    <input class="search_input" bindinput="search" placeholder="搜索想要的商品"></input>
+  </view>
+  <image class="top_mall" bindtap="order" src="/images/mall_order1.png"></image>
+</view>
+
+<!-- 商品列表 -->
+<view class="Mall">
+  <navigator url="../mall/detail/detail?scene={{item._id}}" wx:for="{{mall}}" wx:key="unique" class="mall">
+    <image class="mall_img" mode="aspectFill" src="{{item.cover}}"></image>
+    <view class="mall_name"><text>{{item.name}}</text></view>
+    <view class="mall_price"><text class="mall_price_say">积分</text>{{item.price}}</view>
+    <view class="original">原价￥{{item.original}}</view>
+  </navigator>
+</view>

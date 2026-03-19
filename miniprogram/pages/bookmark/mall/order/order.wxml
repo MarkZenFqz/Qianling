@@ -1,0 +1,19 @@
+<!--pages/help/mall/order/order.wxml-->
+<view class="Order" wx:for="{{order}}" wx:key="unique">
+  <view class="store">{{item.store.name}}</view>
+  <view class="order">
+    <image class="order_image" src="{{item.mall.cover}}" mode="aspectFill"></image>
+    <view class="order_Text">
+      <view class="order_name">{{item.mall.name}}</view>
+      <view class="order_price">
+        <text class="order_price_integral">积分</text>
+        <text>{{item.mall.price}}</text>
+      </view>
+      <view class="order_state">订单状态：{{item.state}}</view>
+      <view class="order_address">
+        <text>{{item.user.Name + item.user.phone  + " "}}</text>
+        <text>{{item.user.address.city[0] + item.user.address.city[1] + item.user.address.city[2] + item.user.address.shipping}}</text>
+      </view>
+    </view>
+  </view>
+</view>

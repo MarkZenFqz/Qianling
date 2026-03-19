@@ -1,0 +1,6 @@
+<!--pages/mine/login/login.wxml-->
+
+<view style="height: {{height}}px" class="Logo">
+  <image class="logo" mode="widthFix" style="margin: {{height}}px 232rpx;" src="/images/logo.jpg" animation="{{animation}}"></image>
+</view>
+<view class="YaoBook" style="opacity: {{opacity}}">黔灵家教</view>

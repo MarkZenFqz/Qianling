@@ -1,0 +1,2 @@
+/* pages/my/report/report.wxss */
+@import "/pages/my/manager/shop/add/add.wxss"

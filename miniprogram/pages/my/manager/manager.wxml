@@ -1,0 +1,36 @@
+<!--pages/My/manager/manager.wxml-->
+
+<view style="height: 20rpx;"></view>
+<navigator class="List" url="/pages/my/manager/teacher/teacher">
+  <image class="list_icon" src="/images/teacher.png"></image>
+  <view class="list_text">家教入驻申请 {{teacher}}</view>
+  <image class="list_right" src="/images/right.png"></image>
+</navigator>
+
+<view style="height: 20rpx;"></view>
+
+<navigator class="List" url="/pages/my/manager/shop/shop">
+  <image class="list_icon" src="/images/mall0.png"></image>
+  <view class="list_text">商品管理</view>
+  <image class="list_right" src="/images/right.png"></image>
+</navigator>
+<view style="height: 1rpx;"></view>
+<navigator class="List" url="/pages/my/manager/order/order">
+  <image class="list_icon" src="/images/mall_order.png"></image>
+  <view class="list_text">积分商城订单管理 {{mall_order}}</view>
+  <image class="list_right" src="/images/right.png"></image>
+</navigator>
+<view style="height: 1rpx;"></view>
+<navigator class="List" url="/pages/my/manager/order/order">
+  <image class="list_icon" src="/images/teacher_order.png"></image>
+  <view class="list_text">家教订单管理 {{course_order}}</view>
+  <image class="list_right" src="/images/right.png"></image>
+</navigator>
+
+<view style="height: 20rpx;"></view>
+
+<navigator class="List" url="/pages/my/manager/report/report">
+  <image class="list_icon" src="/images/report.png"></image>
+  <view class="list_text">线下收费举报 {{report}}</view>
+  <image class="list_right" src="/images/right.png"></image>
+</navigator>

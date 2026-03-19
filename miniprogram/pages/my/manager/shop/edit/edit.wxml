@@ -1,0 +1,62 @@
+<!--pages/mine/manager/mall/add/add.wxml-->
+<form bindsubmit='formSubmit'>
+
+  <view style="height: 20rpx;"></view>
+  <picker mode="selector" range="{{store.classify}}" bindchange="classify">
+    <view class='List'>
+      <view class="title">分类</view>
+      <input name="classify" disabled="true" class="list" placeholder="选择商品分类" value="{{store.classify[index]}}"></input>
+    </view>
+  </picker>
+  <view class='List'>
+    <view class="title">名称</view>
+    <input name="name" value="{{mall.name}}" class="list" maxlength="30" placeholder="请输入名称（限30字，禁输入表情符）"></input>
+  </view>
+
+  <view style="height: 20rpx;"></view>
+
+  <view class='List'>
+    <view class="title">封面</view>
+    <scroll-view scroll-x="{{true}}" class='list'>
+      <image wx:if="{{cover.temp}}" mode='aspectFill' class='photo' src='{{cover.temp}}' bindtap='previewCover'></image>
+      <image wx:if="{{cover.temp.length<1}}" bindtap='upCover' class='icon' src='/images/cover.png'></image>
+    </scroll-view>
+  </view>
+  <navigator url="/pages/my/manager/shop/add/images/images" class="say">搜索图片</navigator>
+
+  <view style="height: 20rpx;"></view>
+
+  <view class='List'>
+    <view class="title">积分</view>
+    <input name="price" value="{{mall.price}}" class="list" type="digit" placeholder="请输入售价"></input>
+  </view>
+  <view class='List'>
+    <view class="title">原价</view>
+    <input name="original" value="{{mall.original}}" class="list" type="digit" placeholder="请输入原价（选填）"></input>
+  </view>
+  <view class='List'>
+    <view class="title">库存</view>
+    <input name="total" value="{{mall.total}}" class="list" type="number" placeholder="请输入库存"></input>
+  </view>
+
+  <view class='List'>
+    <view class="title">详情</view>
+    <scroll-view scroll-x="{{true}}" class='list'>
+      <image wx:for="{{detail.temp}}" wx:key="unique" mode='aspectFill' class='photo' data-index='{{index}}'
+        src='{{item}}' bindtap='previewDetail'></image>
+    </scroll-view>
+  </view>
+
+  <view class='List'>
+    <view class="title">轮播</view>
+    <scroll-view scroll-x="{{true}}" class='list'>
+      <image wx:for="{{swiper.temp}}" wx:key="unique" mode='aspectFill' class='photo' data-index='{{index}}'
+        src='{{item}}' bindtap='previewSwiper'></image>
+    </scroll-view>
+  </view>
+
+  <view class='explain'>图片修改以后修改者手机仍然有之前的缓存，等待更新完成既能展示</view>
+  <button form-type='submit' class='send'>确认</button>
+</form>
+
+<view style="height: 120rpx"></view>
